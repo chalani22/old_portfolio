@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Webdite - Chalani Nadeesha</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/f697aa97c0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="Images/Halani.png" class="logo" >
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contacts</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Web Developer/ Graphic Designer</p>
+                <h1>Hi, I'm <span>Chalani Nadeesha</span><br>from Sri Lanka</h1>
+            </div>
+        </div>
+    </div>
+    <!------------------------About-------------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user 8.jpg" >
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <P class="para">An Ambitious student who has developed
+                        excellent skills for detail, communication,
+                        team working , especially when balancing
+                        educational work load with developing
+                        professional qualifications along with
+                        experience gain from employment. I am
+                        looking for a challenging fast-faced
+                        environment within media to utilize my
+                        knowledge and experiences and develop my
+                        skill set further. </P>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('experiance')">Experiance</p>
+                        <p class="tab-links"onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>English</span><br>English Skills </li>
+                            <li><span>MS office</span><br>MS Office including MS Excel </li>
+                            <li><span>Designing</span><br>Graphic Designing </li>
+                            <li><span>Development</span><br>Web Development </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experiance">
+                        <ul>
+                            <li><span>2021 - 2022</span><br>Bank Trainee at People's Bank</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>G.C.E.O/L(2017)</span><br>Grades - A4 B2 C3  <br>(Index No:70129762) </li>
+                            <li><span>G.C.E.A/L(2020)</span><br>Grades - C3 (Index No;1067211) <br>District Rank-165 <br>Island Rank-1947</li>
+                            <li><span>English Course</span><br>Online live English Course at Britishway English Academy</li>
+                            <li><span>Graphic Designing Diploma</span><br>Graphic Designing Deploma at Ingrin Institute </li>
+                        </ul>
+                    </div>
+                </div>    
+            </div>
+        </div>
+    </div>
+    <!----------Services----------------------->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-regular fa-file-word"></i>
+                    <h2>MS Office</h2>
+                    <p>Have experiances about using MS office package.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Design web site with all quilities you want.I followed web designing course and have experiances.</p>
+                    <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-pencil"></i>
+                    <h2>Graphic Design</h2>
+                    <p>Design graphics with your opinion and have experiances.</p>
+                    <a href="#">Learn More</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!---prtfolio-------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work 1.jpg">    <!--from google--->
+
+                    <div class="layer">
+                        <h3>Web Design</h3>
+                        <p>This web site is for new coffee shop to begin their online business. It not lounched.just for trial </p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work 2.png">   <!--from google--->
+                    <div class="layer">
+                        <h3>Graphic Design</h3>
+                        <p>Designed this cartoons</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work 3.jpg">  <!--from google--->
+                    <div class="layer">
+                        <h3>Web Design</h3>
+                        <p>Design it for pet shop for their online business.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+
+        </div>
+    </div>
+    <!------------contact-------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-sharp fa-solid fa-paper-plane"></i>chalaninadeesha2345@gmail.com</p>
+                    <p><i class="fa-sharp fa-solid fa-phone"></i>+94 741633305</p>
+                    <div class="social-icons">
+                        <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://twitter.com/"><i class="fa-brands fa-square-twitter"></i></a>
+                        <a href="https://instagram.com/"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/Chalani CV.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" row="6" placeholder="Your Message" ></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright<i class="fa-regular fa-copyright"></i> Chalani. Made with<i class="fa-solid fa-heart"></i>by Chalani Nadeesha.</p>
+        </div>
+    </div>
+ <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+ </script>
+ <script>
+
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+ </script> 
+ <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycby7aRfqXilam13koBb4_MCUfMSdKsfsBMyyWu0NX7jazq0snbx7x2MWtPc3LbzI_p9feA/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+            msg.innerHTML = "Message sent successfully"
+            setTimeout(function(){
+                msg.innerHTML = ""
+            },5000)
+            form.reset()
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+   
+</body>
+</html>
